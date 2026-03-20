@@ -1018,3 +1018,4 @@ func getEnvConfig(cmd *Command, suffix string) string {
 	}
 	return v
 }
+// TODO: improved zsh completion
