@@ -2070,3 +2070,5 @@ func defaultVersionFunc(w io.Writer, in interface{}) error {
 	_, err := fmt.Fprintf(w, "%s version %s\n", c.DisplayName(), c.Version)
 	return err
 }
+
+// TODO: simplify initialization flow
